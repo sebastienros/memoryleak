@@ -1,0 +1,20 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@hostAddress=https://localhost:5001
+
+GET {{hostAddress}}/api/bigstring
+###
+
+GET {{hostAddress}}/api/staticstring
+###
+
+GET {{hostAddress}}/api/loh/200000
+###
+
+GET {{hostAddress}}/api/httpclient1?url=https%3A%2F%2Fgithub.com%2F
+###
+
+GET {{hostAddress}}/api/httpclient2?url=https%3A%2F%2Fgithub.com%2F
+###
+
+GET {{hostAddress}}/api/array/2000000
+###
